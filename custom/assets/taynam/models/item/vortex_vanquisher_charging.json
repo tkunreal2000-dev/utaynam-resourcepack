@@ -2104,13 +2104,13 @@
     },
     "firstperson_righthand": {
       "rotation": [
-        168,
+        -12,
         85,
         8
       ],
       "translation": [
         1.5,
-        1.5,
+        2.5,
         0.5
       ],
       "scale": [
@@ -2121,13 +2121,13 @@
     },
     "firstperson_lefthand": {
       "rotation": [
-        168,
+        -12,
         -85,
         -8
       ],
       "translation": [
         1.5,
-        1.5,
+        2.5,
         0.5
       ],
       "scale": [
