@@ -1,6 +1,14 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "taynam:item/vortex_vanquisher"
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "taynam:item/vortex_vanquisher_charging"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "taynam:item/vortex_vanquisher"
+    }
   }
 }
