@@ -130,7 +130,6 @@ def build():
     overlays = []
     # Thứ tự ưu tiên từ thấp -> cao (pack sau ghi đè pack trước nếu trùng file)
     order = [
-        "glowing-glints.zip",
         "low-fire-pack.zip",
         "neofullbright.zip",
         "nofog.zip",
@@ -166,7 +165,7 @@ def build():
             "supported_formats": {"min_inclusive": 15, "max_inclusive": 128},
             "min_format": 15,
             "max_format": 128,
-            "description": "§6§lTây Nam SS3 §7| Fullbright + LowFire + NoFog + Outlines",
+            "description": "§6§lTây Nam SS3 §7| Fullbright + LowFire + NoFog",
         },
         "overlays": {"entries": clean_overlays},
     }
